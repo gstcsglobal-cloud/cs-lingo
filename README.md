@@ -5,7 +5,7 @@
 - 주소: https://gstcsglobal-cloud.github.io/cs-lingo/
 - 로그인 없음 · 학습 기록은 그 기기에만(더보기 › 기록 내보내기/가져오기로 옮긴다)
 - 듣기·말하기 = 브라우저 기능(무료) · AI(회화·교정·발음 풀이·OPIc 채점) = Supabase 엣지펑션 `lingo-ai`
-  (코드는 대시보드 저장소 `supabase/functions/lingo-ai` · 로그인 없는 요청은 이 주소에서 온 것만 · 접속당 하루 60 · 전체 하루 600)
+  (코드는 대시보드 저장소 `supabase/functions/lingo-ai` · 로그인 없는 요청은 이 주소에서 온 것만 · 모델 Sonnet 5.5 · 전체 하루 비용 상한 $5(한국 시각 0시에 새로 셈))
 - 파일을 고치면 `sw.js` 의 `VER` 를 올린다 — 안 올리면 설치된 앱이 옛 화면을 연다.
 - 공개 저장소다 — 고객사·사람·설비 이름을 넣지 않는다.
 - 검사: `node tests/test.mjs .` (playwright · 로컬 서버를 띄워 학습·저장·내보내기·AI 호출 모양을 본다)
